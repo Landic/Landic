@@ -3,7 +3,6 @@
 **AI Python Engineer** · 5 years building Python APIs and event-driven services for conversational AI and e-commerce
 
 [![Email](https://img.shields.io/badge/Email-danylo.volkovv%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:danylo.volkovv@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-HANDLE)
 
 ---
 
